@@ -64,7 +64,6 @@ Synchronous-FIFO/
 ├── tb_sync_fifo.v
 ├── README.md
 ├── fifo.vcd
-└── simulation_output.txt
 ```
 
 - `sync_fifo.v` – FIFO RTL design.
@@ -107,7 +106,7 @@ vvp fifo_test
 gtkwave fifo.vcd
 ```
 
-## 9. Expected Simulation Results
+## 9. Simulation Results
 
 ```text
 PASS: Reset test
@@ -121,7 +120,6 @@ PASS: Empty condition
 PASS: Underflow blocked
 FIFO TEST COMPLETED
 ```
-
 
 
 ## Key Concepts Learned
