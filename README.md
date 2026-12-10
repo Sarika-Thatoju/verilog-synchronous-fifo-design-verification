@@ -145,7 +145,6 @@ FIFO buffers are commonly used in:
 - Memory controllers.
 - Digital signal processing systems.
 
-## 13. Author
 
 **Project:** Synchronous FIFO Design and Verification  
 **Language:** Verilog HDL  
