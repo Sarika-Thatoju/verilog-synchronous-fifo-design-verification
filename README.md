@@ -1,6 +1,6 @@
 # Synchronous FIFO Design and Verification using Verilog
 
-## 1. Project Overview
+## Project Overview
 
 This project implements and verifies a **Synchronous First-In First-Out (FIFO)** memory using Verilog HDL.
 
@@ -8,7 +8,7 @@ A FIFO is a hardware data buffer that follows the First-In First-Out principle. 
 
 The design supports write and read operations, full and empty status detection, and protection against overflow and underflow.
 
-## 2. Project Objectives
+## Project Objectives
 
 - Design a synchronous FIFO using Verilog HDL.
 - Implement read and write pointer logic.
@@ -17,7 +17,7 @@ The design supports write and read operations, full and empty status detection, 
 - Verify FIFO functionality using a Verilog testbench.
 - Analyze simulation waveforms using GTKWave.
 
-## 3. Design Specifications
+## Design Specifications
 
 | Parameter | Value |
 |---|---|
@@ -31,7 +31,7 @@ The design supports write and read operations, full and empty status detection, 
 | Simulation tool | Icarus Verilog |
 | Waveform tool | GTKWave |
 
-## 4. FIFO Architecture
+## FIFO Architecture
 
 The FIFO consists of the following components:
 
@@ -42,7 +42,7 @@ The FIFO consists of the following components:
 - **Full Flag:** Indicates that the FIFO cannot accept another write.
 - **Empty Flag:** Indicates that the FIFO contains no valid data.
 
-## 5. Input and Output Signals
+## Input and Output Signals
 
 | Signal | Direction | Description |
 |---|---|---|
@@ -55,7 +55,7 @@ The FIFO consists of the following components:
 | full | Output | FIFO full status |
 | empty | Output | FIFO empty status |
 
-## 6. Project Files
+## Project Files
 
 ```text
 Synchronous-FIFO/
@@ -73,7 +73,7 @@ Synchronous-FIFO/
 - `fifo.vcd` – Simulation waveform file.
 - `simulation_output.txt` – Simulation results.
 
-## 7. Verification and Test Scenarios
+## Verification and Test Scenarios
 
 The FIFO design is tested using a Verilog testbench.
 
@@ -87,7 +87,7 @@ The FIFO design is tested using a Verilog testbench.
 | Test 6 | Verify FIFO empty condition after reading |
 | Test 7 | Check underflow protection |
 
-## 8. Simulation Instructions
+## Simulation Instructions
 
 ### Step 1: Compile the Verilog files
 
@@ -122,9 +122,9 @@ PASS: Underflow blocked
 FIFO TEST COMPLETED
 ```
 
-*Note: These are the expected results for the provided directed testbench. Replace this section with your actual simulation output after running the test.*
 
-## 10. Key Concepts Learned
+
+## Key Concepts Learned
 
 - Verilog RTL design
 - Synchronous digital design
@@ -136,16 +136,8 @@ FIFO TEST COMPLETED
 - Functional simulation
 - Waveform analysis
 
-## 11. Future Improvements
 
-- Add simultaneous read and write verification.
-- Add reset-during-operation testing.
-- Implement a self-checking testbench.
-- Add SystemVerilog assertions.
-- Add functional coverage.
-- Explore formal verification.
-
-## 12. Applications
+## Applications
 
 FIFO buffers are commonly used in:
 
